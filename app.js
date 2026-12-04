@@ -8,3 +8,10 @@
 const estado = document.getElementById("estado");
 const historial = document.getElementById("historial");
 const botones = document.querySelectorAll("[data-comando]");
+const mensajes = {
+  adelante: "Avanzando",
+  atras: "Retrocediendo",
+  izquierda: "Girando a la izquierda",
+  derecha: "Girando a la derecha",
+  stop: "Robot detenido",
+};
