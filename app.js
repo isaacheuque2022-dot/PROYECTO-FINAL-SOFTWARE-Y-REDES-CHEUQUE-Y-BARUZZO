@@ -1,13 +1,11 @@
 // Panel de control de YoLo.
-// Por ahora el robot está simulado: cada botón muestra el comando en la página.
-// En el TP final, la función enviarComando le manda el comando al servidor
-// con fetch (POST /api/comando) y el servidor se lo pasa al robot por MQTT.
-// En este TP, este archivo no se modifica.
-
+// Por ahora el robot está simulado.
+// Los botones muestran los comandos en la página.
 
 const estado = document.getElementById("estado");
 const historial = document.getElementById("historial");
 const botones = document.querySelectorAll("[data-comando]");
+
 const mensajes = {
   adelante: "Avanzando",
   atras: "Retrocediendo",
@@ -15,3 +13,19 @@ const mensajes = {
   derecha: "Girando a la derecha",
   stop: "Robot detenido",
 };
+function enviarComando(comando) {
+  estado.textContent = mensajes[comando];
+  agregarAlHistorial(comando);
+}
+
+function agregarAlHistorial(comando) {
+  const item = document.createElement("li");
+  const hora = new Date().toLocaleTimeString("es-AR");
+
+  item.textContent = `${hora} · ${mensajes[comando]}`;
+  historial.prepend(item);
+
+  while (historial.children.length > 5) {
+    historial.lastElementChild.remove();
+  }
+}
