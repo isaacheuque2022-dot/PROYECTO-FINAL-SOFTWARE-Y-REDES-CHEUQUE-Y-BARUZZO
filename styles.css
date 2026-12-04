@@ -49,8 +49,8 @@ p {
 }
 
 #camara {
-  background: linear-gradient(135deg, #f7f2ff, #eee5ff);
-  border: 2px dashed #c7a9ed;
+  background: linear-gradient(135deg, #f1ecf8, #eee5ff);
+  border: 2px dashed #b38de4;
   border-radius: 18px;
   padding: 40px 20px;
 }
