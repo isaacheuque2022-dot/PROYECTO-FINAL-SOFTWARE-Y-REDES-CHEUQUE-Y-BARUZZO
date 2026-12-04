@@ -1,4 +1,8 @@
+
 YoLo-Proyecto Final-Version A
+
+YoLo-Proyecto Final-Version Alessia
+
 
 ¿Qué es?
 YoLo es un proyecto integrador que junta las materias de Redes I y Software II. Consiste en una aplicación web que permite controlar un robot con cámara mediante una página web.
