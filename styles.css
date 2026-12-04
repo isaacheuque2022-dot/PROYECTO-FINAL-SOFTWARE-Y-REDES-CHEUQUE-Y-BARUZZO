@@ -82,4 +82,38 @@ p {
   margin: 10px 0;
   border-radius: 13px;
 }
+#controles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
+button {
+  background: linear-gradient(135deg, #b99be5, #8964bd);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 14px rgba(120, 85, 170, 0.2);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #a681d6, #7450a8);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(120, 85, 170, 0.3);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+.pie p {
+  color: #9b89b5;
+  font-size: 13px;
+}
