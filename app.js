@@ -29,3 +29,8 @@ function agregarAlHistorial(comando) {
     historial.lastElementChild.remove();
   }
 }
+botones.forEach((boton) => {
+  boton.addEventListener("click", () => {
+    enviarComando(boton.dataset.comando);
+  });
+});
