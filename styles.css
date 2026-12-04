@@ -55,3 +55,31 @@ p {
   font-size: 16px;
   line-height: 1.6;
 }
+#estado {
+  background: #f0e8ff;
+  color: #8059b5;
+  padding: 15px;
+  border-radius: 15px;
+  font-weight: bold;
+}
+
+#camara {
+  background: linear-gradient(135deg, #f8f3ff, #eee5ff);
+  border: 2px dashed #b99bdf;
+  border-radius: 18px;
+  padding: 40px 20px;
+}
+
+#historial {
+  list-style: none;
+  padding: 0;
+}
+
+#historial li {
+  background: #f4efff;
+  color: #70598e;
+  padding: 13px;
+  margin: 10px 0;
+  border-radius: 13px;
+}
+
