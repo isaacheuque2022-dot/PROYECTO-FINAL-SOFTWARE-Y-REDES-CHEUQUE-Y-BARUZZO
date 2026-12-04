@@ -1,4 +1,4 @@
-YoLo-Proyecto Final-Version Isabella CHe
+YoLo-Proyecto Final-Version A
 
 ¿Qué es?
 YoLo es un proyecto integrador que junta las materias de Redes I y Software II. Consiste en una aplicación web que permite controlar un robot con cámara mediante una página web.
