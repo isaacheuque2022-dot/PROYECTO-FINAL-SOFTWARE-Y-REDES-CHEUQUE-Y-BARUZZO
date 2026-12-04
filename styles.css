@@ -1,8 +1,6 @@
-
 * {
   box-sizing: border-box;
 }
-
 
 body {
   background: linear-gradient(135deg, #f5efff, #eee5ff, #faf7ff);
@@ -14,17 +12,30 @@ body {
   min-height: 100vh;
 }
 
-
-
-
-
-
 .encabezado {
   max-width: 850px;
   margin: 0 auto 30px;
   padding: 30px 20px;
 }
 
+.contenedor {
+  max-width: 850px;
+  margin: auto;
+}
+
+.pie {
+  margin-top: 35px;
+  padding: 15px;
+}
+.tarjeta {
+  background: rgba(255, 255, 255, 0.88);
+  max-width: 700px;
+  margin: 25px auto;
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 8px 25px rgba(110, 80, 150, 0.12);
+  border: 1px solid #eee5ff;
+}
 
 h1 {
   color: #8964bd;
@@ -33,24 +44,14 @@ h1 {
   margin-bottom: 10px;
 }
 
-
 h2 {
   color: #65458b;
   font-size: 23px;
   margin-bottom: 18px;
 }
 
-
 p {
   color: #79698e;
   font-size: 16px;
   line-height: 1.6;
-}
-
-
-
-
-.contenedor {
-  max-width: 850px;
-  margin: auto;
 }
